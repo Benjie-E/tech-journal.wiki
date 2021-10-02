@@ -1,1 +1,1 @@
-Welcome to the tech-journal wiki!
+[SYS255](SYS255)NET150
